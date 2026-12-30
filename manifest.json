@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Vivian Shift Filter",
+  "version": "1.0.0",
+  "description": "Filter Vivian Health nursing job listings by shift (Days, Nights, Evenings/Other) with live counts and persistent preferences.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.vivian.com/*"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vivian-shift-filter@local.dev",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Vivian Shift Filter",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.vivian.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vivian Shift Filter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <div class="header">
+      <h1>Vivian Shift Filter</h1>
+      <span id="status-badge" class="badge">Ready</span>
+    </div>
+
+    <p id="page-hint" class="hint">Open a Vivian Health job listing page to see live counts.</p>
+
+    <div class="section">
+      <div class="section-label">Show Shifts</div>
+      <div class="chip-grid">
+        <button type="button" class="chip" data-shift="all">
+          <span>All</span>
+          <span class="count" id="count-all">–</span>
+        </button>
+        <button type="button" class="chip" data-shift="days">
+          <span>Days</span>
+          <span class="count" id="count-days">–</span>
+        </button>
+        <button type="button" class="chip" data-shift="nights">
+          <span>Nights</span>
+          <span class="count" id="count-nights">–</span>
+        </button>
+        <button type="button" class="chip" data-shift="other">
+          <span>Other</span>
+          <span class="count" id="count-other">–</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Non-matching Jobs</div>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-mode="hide">Hide</button>
+        <button type="button" class="seg-btn" data-mode="dim">Dim</button>
+      </div>
+    </div>
+
+    <label class="toggle-row">
+      <input type="checkbox" id="show-bar-toggle">
+      <span>Show floating filter bar on page</span>
+    </label>
+
+    <p class="footer-note">Filters apply automatically across pages and persist between visits. No data is collected or sent anywhere.</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
