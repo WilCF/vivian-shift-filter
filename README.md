@@ -2,6 +2,8 @@
 
 Filters Vivian Health nursing job listings by shift (**Days**, **Nights**, **Evenings / Other**) with live counts, Hide/Dim modes, and persistent preferences across pagination and site navigation.
 
+**Firefox Add-ons:** [Vivian Shift Filter](https://addons.mozilla.org/firefox/addon/your-addon-slug/) *(replace `your-addon-slug` with the actual listing slug after publication).*
+
 ## GitHub About
 Suggested description: `Firefox extension for filtering Vivian Health nursing job listings by shift: days, nights, and evenings/other.`
 
